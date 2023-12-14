@@ -1,5 +1,3 @@
-[Back](home.md)
-
 # Documentation
 
 ## main.go
