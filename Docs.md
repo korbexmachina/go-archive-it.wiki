@@ -47,11 +47,11 @@ Finally the function logs the execution time of the program
 log.Printf("%d Archive(s) created in [[ %f ]] seconds", count, elapsed.Seconds())
 ```
 
-# utils
+## utils
 
-## config.go
+### config.go
 
-### type Config
+#### type Config
 
 A struct for storing config data, defined as follows:
 
@@ -70,7 +70,7 @@ type Config struct {
 
 ---
 
-### ConfigExists
+#### ConfigExists
 
 ```go
 func ConfigExists(configPath string)
@@ -92,7 +92,7 @@ func ConfigExists(configPath string)
 
 ---
 
-### LoadConfig
+#### LoadConfig
 
 ```go
 func LoadConfig(configPath string) Config
@@ -102,9 +102,9 @@ Takes a path to a `.yaml` file and de-serializes it into a [Config](#struct-Conf
 
 ---
 
-## archive.go
+### archive.go
 
-### Archive
+#### Archive
 
 ```go
 func Archive(vaultPath string, archivePath string, archiveType uint8)
@@ -120,7 +120,7 @@ func Archive(vaultPath string, archivePath string, archiveType uint8)
 
 ---
 
-### Cleanup
+#### Cleanup
 
 ```go
 func Cleanup(archivePath string, retention uint8) error
