@@ -1,4 +1,4 @@
-[Back](index.md)
+[Back](home.md)
 
 # Documentation
 
